@@ -1,0 +1,6 @@
+__pycache__/
+.idea/
+index.faiss
+chunks.json
+telemetry.jsonl
+check.py

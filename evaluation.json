@@ -1,0 +1,331 @@
+[
+  {
+    "question": "When was Nancy Grace Roman born?",
+    "gold_answer": "Nancy Grace Roman was born on May 16, 1925.",
+    "gold_chunk_hint": "Born May 16, 1925",
+    "answerable": true,
+    "type": "easy"
+  },
+  {
+    "question": "Where was Nancy Grace Roman born?",
+    "gold_answer": "She was born in Nashville, Tennessee, United States.",
+    "gold_chunk_hint": "Nashville, Tennessee, U.S.",
+    "answerable": true,
+    "type": "easy"
+  },
+  {
+    "question": "When did Nancy Grace Roman die?",
+    "gold_answer": "She died on December 25, 2018.",
+    "gold_chunk_hint": "Died December 25, 2018",
+    "answerable": true,
+    "type": "easy"
+  },
+  {
+    "question": "What was Nancy Grace Roman's field?",
+    "gold_answer": "Her field was astronomy.",
+    "gold_chunk_hint": "Fields Astronomy",
+    "answerable": true,
+    "type": "easy"
+  },
+  {
+    "question": "Which colleges did Nancy Grace Roman attend?",
+    "gold_answer": "She attended Swarthmore College and the University of Chicago.",
+    "gold_chunk_hint": "Education Swarthmore College University of Chicago",
+    "answerable": true,
+    "type": "easy"
+  },
+  {
+    "question": "What was Nancy Grace Roman's Ph.D. dissertation about?",
+    "gold_answer": "Her dissertation was on the Ursa Major Moving Group.",
+    "gold_chunk_hint": "She received her Ph.D. in astronomy in 1949, having written a dissertation on the Ursa Major Moving Group.",
+    "answerable": true,
+    "type": "easy"
+  },
+  {
+    "question": "Where did Roman work for six years after graduate school?",
+    "gold_answer": "She worked at Yerkes Observatory.",
+    "gold_chunk_hint": "She worked at Yerkes for six years",
+    "answerable": true,
+    "type": "easy"
+  },
+  {
+    "question": "What did Roman's research at Yerkes focus on?",
+    "gold_answer": "It focused on stellar spectroscopy, especially F- and G-type stars and high-velocity stars.",
+    "gold_chunk_hint": "research focused on stellar spectroscopy, emphasizing F and G type stars and high-velocity stars",
+    "answerable": true,
+    "type": "easy"
+  },
+  {
+    "question": "What was the name of the star whose emission spectrum Roman observed changing completely?",
+    "gold_answer": "The star was AG Draconis.",
+    "gold_chunk_hint": "Roman observed the star AG Draconis and discovered that its emission spectrum had completely changed",
+    "answerable": true,
+    "type": "easy"
+  },
+  {
+    "question": "When did Roman join the Naval Research Laboratory?",
+    "gold_answer": "She joined the Naval Research Laboratory in 1954.",
+    "gold_chunk_hint": "Roman went to the Naval Research Laboratory and entered the radio astronomy program in 1954",
+    "answerable": true,
+    "type": "easy"
+  },
+  {
+    "question": "What frequency did Roman use to map much of the Milky Way?",
+    "gold_answer": "She mapped much of the Milky Way at 440 MHz.",
+    "gold_chunk_hint": "mapping much of the Milky Way galaxy at a frequency of 440 MHz",
+    "answerable": true,
+    "type": "easy"
+  },
+  {
+    "question": "When did Roman arrive at NASA?",
+    "gold_answer": "She arrived at NASA in late February 1959.",
+    "gold_chunk_hint": "Roman arrived at NASA in late February 1959",
+    "answerable": true,
+    "type": "easy"
+  },
+  {
+    "question": "What was Roman's position when she first arrived at NASA?",
+    "gold_answer": "She arrived as Head of Observational Astronomy.",
+    "gold_chunk_hint": "arrived at NASA in late February 1959 as Head of Observational Astronomy",
+    "answerable": true,
+    "type": "easy"
+  },
+  {
+    "question": "What was the first successful space telescope mentioned in the article?",
+    "gold_answer": "Orbiting Astronomical Observatory 2, launched in December 1968, became the first successful space telescope.",
+    "gold_chunk_hint": "Orbiting Astronomical Observatory 2, launched in December 1968, which became the first successful space telescope",
+    "answerable": true,
+    "type": "easy"
+  },
+  {
+    "question": "In what year did Roman retire early from NASA?",
+    "gold_answer": "She took an early retirement opportunity in 1979.",
+    "gold_chunk_hint": "she took an early retirement opportunity in 1979",
+    "answerable": true,
+    "type": "easy"
+  },
+  {
+    "question": "Explain how Roman's work at Yerkes contributed to her reputation and what kinds of stars she studied.",
+    "gold_answer": "At Yerkes, Roman studied stellar spectroscopy, especially F- and G-type and high-velocity stars, and produced highly cited papers; in 1950 she had three papers in the top 100 for the year with over 3,000 citations.",
+    "gold_chunk_hint": "At Yerkes, Roman's research focused on stellar spectroscopy, emphasizing F and G type stars and high-velocity stars",
+    "answerable": true,
+    "type": "multi_part"
+  },
+  {
+    "question": "How did Roman's discoveries about stellar motion and chemical composition contribute to understanding the Milky Way?",
+    "gold_answer": "She found that stars with fewer elements heavier than hydrogen and helium moved faster, and that stars differed in age and Galactic motion; these observations provided clues to the structure and formation of the galaxy.",
+    "gold_chunk_hint": "These fundamental observations of the structure of the galaxy provided the first clue to its formation",
+    "answerable": true,
+    "type": "multi_part"
+  },
+  {
+    "question": "What were Roman's main responsibilities and scientific contributions at the Naval Research Laboratory?",
+    "gold_answer": "She worked in radio astronomy, geodesy, and underwater sound propagation, rose to head the microwave spectroscopy section, mapped much of the Milky Way at 440 MHz, and pioneered radio astronomy in geodetic work.",
+    "gold_chunk_hint": "Roman's work at the NRL included radio astronomy, geodesy, and even the propagation of sound underwater",
+    "answerable": true,
+    "type": "multi_part"
+  },
+  {
+    "question": "Describe how Roman helped shape NASA's astronomy program after joining the agency.",
+    "gold_answer": "She became Chief of Astronomy, built the space astronomy program, consulted the wider astronomical community, developed program budgets and scientific participation, and established a model in which NASA coordinated major astronomy projects for the broader scientific community.",
+    "gold_chunk_hint": "She established the policy that major astronomy projects would be managed by NASA for the good of the broader scientific community",
+    "answerable": true,
+    "type": "multi_part"
+  },
+  {
+    "question": "What difficulties did the OAO program face, and what was its eventual outcome under Roman's leadership?",
+    "gold_answer": "OAO-1 suffered technical difficulties and failed three days after reaching orbit, but OAO-2 launched successfully in December 1968 and became the first successful space telescope; OAO-3, Copernicus, later operated successfully from 1972 to 1981.",
+    "gold_chunk_hint": "technical difficulties resulted in a descoped version launched in 1966, but which failed three days after reaching orbit",
+    "answerable": true,
+    "type": "multi_part"
+  },
+  {
+    "question": "How did Roman contribute to the development and political support of the Large Space Telescope that became Hubble?",
+    "gold_answer": "She created the Science Steering Group, brought together NASA engineers and astronomers, helped establish the program structure and science operations, advocated publicly for the telescope, built support among influential figures, and wrote testimony to Congress to justify continued funding.",
+    "gold_chunk_hint": "In 1971 Roman set up the Science Steering Group for the Large Space Telescope",
+    "answerable": true,
+    "type": "multi_part"
+  },
+  {
+    "question": "Compare Roman's work before NASA with her work at NASA.",
+    "gold_answer": "Before NASA she conducted observational and radio astronomy research, including stellar spectroscopy, high-velocity stars, and Milky Way mapping. At NASA she shifted toward leading and organizing large space-astronomy programs, including OSO, OAO, other satellite missions, and the Large Space Telescope.",
+    "gold_chunk_hint": "After leaving the University of Chicago, Roman went to the Naval Research Laboratory",
+    "answerable": true,
+    "type": "multi_part"
+  },
+  {
+    "question": "Explain how Roman supported science education and opportunities for women after and during her career.",
+    "gold_answer": "She advocated for women in science, spoke to children and girls about science careers, taught advanced junior-high and high-school students and K-12 science teachers, and received recognition from several women's organizations for advancing women in senior science management.",
+    "gold_chunk_hint": "Roman was an active public speaker and educator, and an advocate for women in the sciences",
+    "answerable": true,
+    "type": "multi_part"
+  },
+  {
+    "question": "What was Nancy Grace Roman's favorite programming language?",
+    "gold_answer": null,
+    "gold_chunk_hint": null,
+    "answerable": false,
+    "type": "unanswerable"
+  },
+  {
+    "question": "What was Roman's favorite telescope design?",
+    "gold_answer": null,
+    "gold_chunk_hint": null,
+    "answerable": false,
+    "type": "unanswerable"
+  },
+  {
+    "question": "How many siblings did Nancy Grace Roman have?",
+    "gold_answer": null,
+    "gold_chunk_hint": null,
+    "answerable": false,
+    "type": "unanswerable"
+  },
+  {
+    "question": "What was Roman's favorite astronomical object to observe?",
+    "gold_answer": null,
+    "gold_chunk_hint": null,
+    "answerable": false,
+    "type": "unanswerable"
+  },
+  {
+    "question": "What was Nancy Grace Roman's exact salary at NASA?",
+    "gold_answer": null,
+    "gold_chunk_hint": null,
+    "answerable": false,
+    "type": "unanswerable"
+  },
+  {
+    "question": "Which university did Roman attend for her undergraduate degree besides Swarthmore?",
+    "gold_answer": null,
+    "gold_chunk_hint": null,
+    "answerable": false,
+    "type": "unanswerable"
+  },
+  {
+    "question": "What was the exact budget of the Large Space Telescope when Roman first proposed it?",
+    "gold_answer": null,
+    "gold_chunk_hint": null,
+    "answerable": false,
+    "type": "unanswerable"
+  },
+  {
+    "question": "What was Roman's favorite musical instrument?",
+    "gold_answer": null,
+    "gold_chunk_hint": null,
+    "answerable": false,
+    "type": "unanswerable"
+  },
+  {
+    "question": "On what date was the astronomer Roman born?",
+    "gold_answer": "Nancy Grace Roman was born on May 16, 1925.",
+    "gold_chunk_hint": "Born May 16, 1925",
+    "answerable": true,
+    "type": "paraphrase"
+  },
+  {
+    "question": "Which institutions provided Roman's college education?",
+    "gold_answer": "She attended Swarthmore College and the University of Chicago.",
+    "gold_chunk_hint": "Education Swarthmore College University of Chicago",
+    "answerable": true,
+    "type": "paraphrase"
+  },
+  {
+    "question": "What subject did Roman investigate in her doctoral dissertation?",
+    "gold_answer": "Her dissertation was on the Ursa Major Moving Group.",
+    "gold_chunk_hint": "a dissertation on the Ursa Major Moving Group",
+    "answerable": true,
+    "type": "paraphrase"
+  },
+  {
+    "question": "Which astronomical object changed its emission spectrum in Roman's observations?",
+    "gold_answer": "AG Draconis.",
+    "gold_chunk_hint": "the star AG Draconis and discovered that its emission spectrum had completely changed",
+    "answerable": true,
+    "type": "paraphrase"
+  },
+  {
+    "question": "At what radio frequency did Roman survey much of our galaxy?",
+    "gold_answer": "She mapped much of the Milky Way at 440 MHz.",
+    "gold_chunk_hint": "mapping much of the Milky Way galaxy at a frequency of 440 MHz",
+    "answerable": true,
+    "type": "paraphrase"
+  },
+  {
+    "question": "In which year did Roman begin working at NASA?",
+    "gold_answer": "She arrived at NASA in late February 1959.",
+    "gold_chunk_hint": "Roman arrived at NASA in late February 1959",
+    "answerable": true,
+    "type": "paraphrase"
+  },
+  {
+    "question": "Which orbiting observatory became the first successful space telescope?",
+    "gold_answer": "Orbiting Astronomical Observatory 2 (OAO-2), launched in December 1968, became the first successful space telescope.",
+    "gold_chunk_hint": "Orbiting Astronomical Observatory 2, launched in December 1968, which became the first successful space telescope",
+    "answerable": true,
+    "type": "paraphrase"
+  },
+  {
+    "question": "When did Roman take early retirement from NASA?",
+    "gold_answer": "She took an early retirement opportunity in 1979.",
+    "gold_chunk_hint": "she took an early retirement opportunity in 1979",
+    "answerable": true,
+    "type": "paraphrase"
+  },
+  {
+    "question": "What were the advantages of Roman's move to NASA?",
+    "gold_answer": null,
+    "gold_chunk_hint": null,
+    "answerable": false,
+    "type": "near_miss"
+  },
+  {
+    "question": "What led Roman to leave her university position before joining the Naval Research Laboratory?",
+    "gold_answer": "She eventually left her university job because of the scarcity of tenured research positions available to women; Gerard Kuiper recommended a position at the Naval Research Laboratory.",
+    "gold_chunk_hint": "Roman eventually left her job at the university because of the scarcity of tenured research positions available to women",
+    "answerable": true,
+    "type": "near_miss"
+  },
+  {
+    "question": "What was the first unsuccessful space telescope mission discussed in the article?",
+    "gold_answer": "OAO-1 was the first unsuccessful mission discussed: a descoped version launched in 1966 but failed three days after reaching orbit.",
+    "gold_chunk_hint": "a descoped version launched in 1966, but which failed three days after reaching orbit",
+    "answerable": true,
+    "type": "near_miss"
+  },
+  {
+    "question": "What was the first successful space telescope discussed in the article?",
+    "gold_answer": "Orbiting Astronomical Observatory 2, launched in December 1968, became the first successful space telescope.",
+    "gold_chunk_hint": "Orbiting Astronomical Observatory 2, launched in December 1968, which became the first successful space telescope",
+    "answerable": true,
+    "type": "near_miss"
+  },
+  {
+    "question": "Which type of stars did Roman say moved faster: stars with more heavy elements or fewer heavy elements?",
+    "gold_answer": "Stars with smaller amounts of elements heavier than hydrogen and helium moved faster than stars with more heavy elements.",
+    "gold_chunk_hint": "stars with smaller amounts of elements heavier than hydrogen and helium move faster than stars that have more heavy elements",
+    "answerable": true,
+    "type": "near_miss"
+  },
+  {
+    "question": "Which type of stars did Roman say moved slower: stars with fewer heavy elements or more heavy elements?",
+    "gold_answer": "The text states that stars with more heavy elements moved more slowly than stars with smaller amounts of heavy elements.",
+    "gold_chunk_hint": "stars with smaller amounts of elements heavier than hydrogen and helium move faster than stars that have more heavy elements",
+    "answerable": true,
+    "type": "near_miss"
+  },
+  {
+    "question": "Did Roman leave NASA in 1979 or begin her NASA career in 1979?",
+    "gold_answer": "She took an early retirement opportunity in 1979, after working for NASA for twenty-one years.",
+    "gold_chunk_hint": "After working for NASA for twenty-one years, she took an early retirement opportunity in 1979",
+    "answerable": true,
+    "type": "near_miss"
+  },
+  {
+    "question": "Did Roman arrive at NASA in 1959 or 1979?",
+    "gold_answer": "She arrived at NASA in late February 1959; 1979 was the year of her early retirement.",
+    "gold_chunk_hint": "Roman arrived at NASA in late February 1959",
+    "answerable": true,
+    "type": "near_miss"
+  }
+]
